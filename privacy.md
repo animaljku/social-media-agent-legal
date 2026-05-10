@@ -149,4 +149,4 @@ We may update this Privacy Policy as the App evolves. Material changes will be a
 Turner Marketing
 558 CR 2131
 qwyk5gmttv@privaterelay.appleid.com
-[SUPPORT URL]
+https://github.com/animaljku/social-media-agent-legal
